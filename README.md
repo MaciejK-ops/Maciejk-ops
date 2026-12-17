@@ -1,7 +1,13 @@
-## Hi there 👋
+# Hi, I'm Maciej! 👋
 
-<!--
-**MaciejK-ops/Maciejk-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Data Analyst | SQL | Python | Power BI | Excel
+
+I'm passionate about data analysis and transforming raw data
+into meaningful insights.
+
+Currently developing my skills in SQL, Python, Power BI,
+Excel and data visualization.
+
 ## 🛠️ Technical Skills
 
 ### 💻 Programming & Databases
@@ -24,6 +30,14 @@
 - Excel Data Visualization
 - Power Query
 - DAX
+
+### 📈 Data Analysis Methods
+
+![A/B Testing](https://img.shields.io/badge/A%2FB_Testing-Beginner-orange?style=for-the-badge)
+
+- Exploratory Data Analysis (EDA)
+- Data Cleaning
+- Basic A/B Testing
 
 ### 📈 Data Analysis Methods
 
