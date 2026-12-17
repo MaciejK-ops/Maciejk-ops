@@ -1,6 +1,6 @@
 # Hi, I'm Maciej! 👋
 
-### Junior Data Analyst | SQL | Python | Power BI | Excel
+### Data Analyst | SQL | Python | Power BI | Excel
 
 I'm passionate about data analysis and transforming raw data
 into meaningful insights.
